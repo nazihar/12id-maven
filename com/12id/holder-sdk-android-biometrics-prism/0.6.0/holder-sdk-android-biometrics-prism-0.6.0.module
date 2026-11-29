@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.12id",
+    "module": "holder-sdk-android-biometrics-prism",
+    "version": "0.6.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.12id",
+          "module": "holder-sdk-android",
+          "version": {
+            "requires": "0.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "holder-sdk-android-biometrics-prism-0.6.0.aar",
+          "url": "holder-sdk-android-biometrics-prism-0.6.0.aar",
+          "size": 19442,
+          "sha512": "270fbe457f30df3b3ae274695a483b95d0564f9db001a510372e1603ea8d5e05c15bbf218e43fac42db0e13735a4de70b79ad51a3f993ef27c1ce477b594b3ba",
+          "sha256": "ff0d7f94955794d46a9b4da5cb2a3bf42cd1118c426237cec6fc63fde4c955c0",
+          "sha1": "334d6fccd30647cc9431c869d494ecf4883d16af",
+          "md5": "d1035f1fee1f5fdb44a6c43b8c82e267"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.12id",
+          "module": "prism-sdk-android",
+          "version": {
+            "requires": "0.8.0-c400cc3"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-ktx",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.12id",
+          "module": "holder-sdk-android",
+          "version": {
+            "requires": "0.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "holder-sdk-android-biometrics-prism-0.6.0.aar",
+          "url": "holder-sdk-android-biometrics-prism-0.6.0.aar",
+          "size": 19442,
+          "sha512": "270fbe457f30df3b3ae274695a483b95d0564f9db001a510372e1603ea8d5e05c15bbf218e43fac42db0e13735a4de70b79ad51a3f993ef27c1ce477b594b3ba",
+          "sha256": "ff0d7f94955794d46a9b4da5cb2a3bf42cd1118c426237cec6fc63fde4c955c0",
+          "sha1": "334d6fccd30647cc9431c869d494ecf4883d16af",
+          "md5": "d1035f1fee1f5fdb44a6c43b8c82e267"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "holder-sdk-android-biometrics-prism-0.6.0-sources.jar",
+          "url": "holder-sdk-android-biometrics-prism-0.6.0-sources.jar",
+          "size": 5190,
+          "sha512": "c50abffe06ef7aff6f9756cfe872a61b66867aa79cb6e966b1b44a6edd9c206b85ac4f3bfdfa3a6a13b8382c7f37a388b56c486b02b3873673fe13c7befe38c9",
+          "sha256": "6b61088328c8dea01278712af562631187d557fb5c302a1325decd8658e6e4c5",
+          "sha1": "5cad2b6fbe0f5309e910f112a336f983f72413d3",
+          "md5": "c382d8ea84c1993e6cfd527e6ef4adf1"
+        }
+      ]
+    }
+  ]
+}
