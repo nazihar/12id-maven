@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.12id",
+    "module": "holder-sdk-android",
+    "version": "0.7.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "holder-sdk-android-0.7.0.aar",
+          "url": "holder-sdk-android-0.7.0.aar",
+          "size": 2063594,
+          "sha512": "a2d639f89c4d4188ad625ac3ef1e172650a0bf86920b828d4ab54615978a0055704ecb57e81de549d23b7997e1ca3c531d88ac1ed2f8392f3bf9a34bc0866d7f",
+          "sha256": "885a570c84a3cbb26254e6032b46e8bca5d0cf68b9145b3e7bdc4e44690509a0",
+          "sha1": "1e9bf068aff023098e71d9118ea8d6f52bec9df2",
+          "md5": "17fc6f17f67b620359bda3e6a0871851"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.12id",
+          "module": "holder-sdk-native",
+          "version": {
+            "requires": "0.2.1-12id.1"
+          }
+        },
+        {
+          "group": "org.didcommx",
+          "module": "peerdid",
+          "version": {
+            "requires": "0.5.0"
+          },
+          "excludes": [
+            {
+              "group": "com.github.multiformats",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "1.7.32"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-process",
+          "version": {
+            "requires": "2.9.4"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "holder-sdk-android-0.7.0.aar",
+          "url": "holder-sdk-android-0.7.0.aar",
+          "size": 2063594,
+          "sha512": "a2d639f89c4d4188ad625ac3ef1e172650a0bf86920b828d4ab54615978a0055704ecb57e81de549d23b7997e1ca3c531d88ac1ed2f8392f3bf9a34bc0866d7f",
+          "sha256": "885a570c84a3cbb26254e6032b46e8bca5d0cf68b9145b3e7bdc4e44690509a0",
+          "sha1": "1e9bf068aff023098e71d9118ea8d6f52bec9df2",
+          "md5": "17fc6f17f67b620359bda3e6a0871851"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "holder-sdk-android-0.7.0-sources.jar",
+          "url": "holder-sdk-android-0.7.0-sources.jar",
+          "size": 257321,
+          "sha512": "8001da27d55c0543cf5ce66e35a9a93d18a4830cc72f096da9894662dacb8c1a3921e0a03efb1ea7f90f54070e599ec0fc3ed5162c41e111f6aedc13180c64c4",
+          "sha256": "596cf698864d877fd9b717171617379db5a06decc3372362223252a053534f8b",
+          "sha1": "e0d04e0c6d82190c4eca09c25d43abf9cae83c81",
+          "md5": "fac91b50e9dc7350a7ff2d1277cca3a1"
+        }
+      ]
+    }
+  ]
+}
